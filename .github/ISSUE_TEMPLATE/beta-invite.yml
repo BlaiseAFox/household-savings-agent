@@ -1,0 +1,18 @@
+name: Request a beta invite
+description: Register interest using your GitHub account. Requests are public.
+title: Beta invite request
+labels: [beta-interest]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The beta has yet to open. Submit this issue from the GitHub account you want associated with the request. No other details are needed.
+
+        **This issue is public.** Keep email addresses, statements, and household details out of the title, issue, and comments.
+  - type: checkboxes
+    id: acknowledgement
+    attributes:
+      label: Public request
+      options:
+        - label: I’m interested in a beta invite and understand that this request is public.
+          required: true
