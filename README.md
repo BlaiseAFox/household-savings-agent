@@ -1,23 +1,23 @@
 # Household Savings Agent
 
-**[View the sample bill walkthrough](https://blaiseafox.github.io/household-savings-agent/)**
+I’m building an AI agent that helps Australian households find better deals and act on them. It starts with bank statements and bills, flags subscriptions a household might be paying for without using, and compares alternatives based on what people use and want to keep.
 
-A household pays A$95 a month for internet and uses the home phone. The cheapest option drops the phone line. The sample shows why the agent would recommend a different plan that keeps it and saves A$126 in the first year.
+[![Try the sample broadband comparison](docs/assets/overview.png)](https://blaiseafox.github.io/household-savings-agent/)
 
-**Invite-only beta. Source release planned.**
+**[Try the public demo](https://blaiseafox.github.io/household-savings-agent/)** · **[Request a beta invite](https://github.com/BlaiseAFox/household-savings-agent/issues/new?template=beta-invite.yml)**
 
-Household Savings Agent is a project to help people understand their bills, find better offers that fit their household, and make changes they approve. The idea is to do the comparison work a household would do if it had the time, including checking what a cheaper offer would change.
+**Invite-only beta. Source release planned.** The public demo uses a fictional bill and offers. Change the upload-speed preference to see how it affects the recommendation.
 
-## Available today
+## Early testing
 
-The public walkthrough uses a fictional bill and two fictional offers. You can see the comparison and the reason for the recommendation. The agent is in development and the beta has yet to open.
+I first tested the prototype on recurring expenses with three households. In one case, it helped bring annual recurring costs from about **A$48,000 to A$33,000** while the household kept the benefits it used.
 
-## What’s next
+## What I’m building next
 
-The first private trial will focus on recurring charges from a redacted statement. It will show what each charge appears to be, what might be worth changing, and what still needs checking. Switching and cancellation with explicit approval are goals for later development.
+I’m building the ability to cancel, downgrade or switch services with the household’s approval, then check the next bill to see whether the promised saving showed up.
 
-## Beta invites
+The aim is a free, open-source tool households can use for everyday purchases. Providers will never pay for a higher ranking. The agent’s source release is planned, and the hosted beta has yet to open.
 
-[Request an invite on GitHub](https://github.com/BlaiseAFox/household-savings-agent/issues/new?template=beta-invite.yml). Requests are public. Use your GitHub account and leave out your email address, bills and household details. When the beta opens, approved testers will receive instructions for providing their sign-in email privately.
+## Beta access
 
-The agent code has a planned open-source release. This repository contains the project overview and a static sample walkthrough.
+Invite requests are public. Use your GitHub account and leave out your email address, bills and household details. I’ll ask approved testers for their sign-in email privately when the beta opens.
